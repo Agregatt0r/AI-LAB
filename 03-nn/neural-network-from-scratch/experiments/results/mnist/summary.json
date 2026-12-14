@@ -1,0 +1,166 @@
+{
+  "config": {
+    "hidden": [
+      128,
+      64
+    ],
+    "epochs": 10,
+    "lr": 0.001,
+    "batch_size": 64
+  },
+  "train_seconds": 7.3,
+  "validation": {
+    "loss": 0.09928199511902694,
+    "accuracy": 0.9765,
+    "macro_f1": 0.9764478400602485
+  },
+  "test": {
+    "loss": 0.08221666956614765,
+    "accuracy": 0.9779,
+    "macro_f1": 0.9777328328276708
+  },
+  "final_train_loss": 0.01693561824726479,
+  "final_val_loss": 0.09928199511902694,
+  "sweep": {
+    "layers": [
+      {
+        "label": "1 layer(s)",
+        "hidden": [
+          128
+        ],
+        "lr": 0.001,
+        "batch": 64,
+        "val_accuracy": 0.9644,
+        "seconds": 1.9
+      },
+      {
+        "label": "2 layer(s)",
+        "hidden": [
+          128,
+          128
+        ],
+        "lr": 0.001,
+        "batch": 64,
+        "val_accuracy": 0.9654,
+        "seconds": 2.2
+      },
+      {
+        "label": "3 layer(s)",
+        "hidden": [
+          128,
+          128,
+          128
+        ],
+        "lr": 0.001,
+        "batch": 64,
+        "val_accuracy": 0.9673,
+        "seconds": 2.7
+      }
+    ],
+    "width": [
+      {
+        "label": "32 neurons",
+        "hidden": [
+          32,
+          32
+        ],
+        "lr": 0.001,
+        "batch": 64,
+        "val_accuracy": 0.9493,
+        "seconds": 0.8
+      },
+      {
+        "label": "128 neurons",
+        "hidden": [
+          128,
+          128
+        ],
+        "lr": 0.001,
+        "batch": 64,
+        "val_accuracy": 0.9654,
+        "seconds": 2.3
+      },
+      {
+        "label": "256 neurons",
+        "hidden": [
+          256,
+          256
+        ],
+        "lr": 0.001,
+        "batch": 64,
+        "val_accuracy": 0.9722,
+        "seconds": 4.4
+      }
+    ],
+    "lr": [
+      {
+        "label": "lr=0.01",
+        "hidden": [
+          128,
+          64
+        ],
+        "lr": 0.01,
+        "batch": 64,
+        "val_accuracy": 0.9609,
+        "seconds": 2.1
+      },
+      {
+        "label": "lr=0.001",
+        "hidden": [
+          128,
+          64
+        ],
+        "lr": 0.001,
+        "batch": 64,
+        "val_accuracy": 0.9666,
+        "seconds": 2.1
+      },
+      {
+        "label": "lr=0.0001",
+        "hidden": [
+          128,
+          64
+        ],
+        "lr": 0.0001,
+        "batch": 64,
+        "val_accuracy": 0.9365,
+        "seconds": 2.1
+      }
+    ],
+    "batch": [
+      {
+        "label": "batch=16",
+        "hidden": [
+          128,
+          64
+        ],
+        "lr": 0.001,
+        "batch": 16,
+        "val_accuracy": 0.9659,
+        "seconds": 7.5
+      },
+      {
+        "label": "batch=64",
+        "hidden": [
+          128,
+          64
+        ],
+        "lr": 0.001,
+        "batch": 64,
+        "val_accuracy": 0.9666,
+        "seconds": 2.2
+      },
+      {
+        "label": "batch=256",
+        "hidden": [
+          128,
+          64
+        ],
+        "lr": 0.001,
+        "batch": 256,
+        "val_accuracy": 0.9604,
+        "seconds": 1.0
+      }
+    ]
+  }
+}

@@ -22,3 +22,7 @@ env/
 .env.*
 *.local
 .continue/config.json
+
+# Generated data and models (03-nn)
+03-nn/neural-network-from-scratch/data/
+03-nn/neural-network-from-scratch/models/
