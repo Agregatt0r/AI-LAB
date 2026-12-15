@@ -1,0 +1,255 @@
+{
+  "name": "resnet_scratch",
+  "kind": "resnet",
+  "device": "mps",
+  "model_kwargs": {
+    "pretrained": false
+  },
+  "normalization": "cifar",
+  "best_epoch": 14,
+  "val_accuracy": 0.925000011920929,
+  "test_loss": 0.26321592926979065,
+  "test_accuracy": 0.9128999710083008,
+  "test_macro_f1": 0.9124415330176054,
+  "per_class": [
+    {
+      "class": "airplane",
+      "precision": 0.9091796875,
+      "recall": 0.931,
+      "f1": 0.9199604743083004,
+      "support": 1000
+    },
+    {
+      "class": "automobile",
+      "precision": 0.960435212660732,
+      "recall": 0.971,
+      "f1": 0.9656887120835406,
+      "support": 1000
+    },
+    {
+      "class": "bird",
+      "precision": 0.8989473684210526,
+      "recall": 0.854,
+      "f1": 0.875897435897436,
+      "support": 1000
+    },
+    {
+      "class": "cat",
+      "precision": 0.8449023861171366,
+      "recall": 0.779,
+      "f1": 0.8106139438085328,
+      "support": 1000
+    },
+    {
+      "class": "deer",
+      "precision": 0.8951923076923077,
+      "recall": 0.931,
+      "f1": 0.9127450980392157,
+      "support": 1000
+    },
+    {
+      "class": "dog",
+      "precision": 0.851207729468599,
+      "recall": 0.881,
+      "f1": 0.8658476658476658,
+      "support": 1000
+    },
+    {
+      "class": "frog",
+      "precision": 0.9154658981748319,
+      "recall": 0.953,
+      "f1": 0.9338559529642332,
+      "support": 1000
+    },
+    {
+      "class": "horse",
+      "precision": 0.9507692307692308,
+      "recall": 0.927,
+      "f1": 0.9387341772151899,
+      "support": 1000
+    },
+    {
+      "class": "ship",
+      "precision": 0.9566968781470292,
+      "recall": 0.95,
+      "f1": 0.9533366783743101,
+      "support": 1000
+    },
+    {
+      "class": "truck",
+      "precision": 0.9435084241823588,
+      "recall": 0.952,
+      "f1": 0.9477351916376308,
+      "support": 1000
+    }
+  ],
+  "top_confusions": [
+    {
+      "true": "cat",
+      "predicted": "dog",
+      "count": 103
+    },
+    {
+      "true": "dog",
+      "predicted": "cat",
+      "count": 67
+    },
+    {
+      "true": "bird",
+      "predicted": "frog",
+      "count": 34
+    },
+    {
+      "true": "bird",
+      "predicted": "deer",
+      "count": 30
+    },
+    {
+      "true": "cat",
+      "predicted": "frog",
+      "count": 29
+    }
+  ],
+  "confusion_matrix": [
+    [
+      931,
+      4,
+      13,
+      8,
+      7,
+      1,
+      4,
+      1,
+      23,
+      8
+    ],
+    [
+      3,
+      971,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      23
+    ],
+    [
+      28,
+      0,
+      854,
+      21,
+      30,
+      18,
+      34,
+      9,
+      4,
+      2
+    ],
+    [
+      14,
+      0,
+      29,
+      779,
+      26,
+      103,
+      29,
+      12,
+      3,
+      5
+    ],
+    [
+      2,
+      1,
+      15,
+      17,
+      931,
+      9,
+      13,
+      12,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      12,
+      67,
+      22,
+      881,
+      4,
+      12,
+      1,
+      0
+    ],
+    [
+      5,
+      0,
+      19,
+      9,
+      5,
+      3,
+      953,
+      2,
+      2,
+      2
+    ],
+    [
+      8,
+      0,
+      6,
+      16,
+      18,
+      19,
+      1,
+      927,
+      1,
+      4
+    ],
+    [
+      23,
+      8,
+      1,
+      2,
+      1,
+      0,
+      2,
+      0,
+      950,
+      13
+    ],
+    [
+      9,
+      27,
+      1,
+      3,
+      0,
+      1,
+      1,
+      0,
+      6,
+      952
+    ]
+  ],
+  "parameters": 11173962,
+  "checkpoint_size_mb": 44.774539,
+  "latency": [
+    {
+      "batch_size": 1,
+      "repeats": 200,
+      "median_ms_per_call": 5.084708682261407,
+      "p95_ms_per_call": 7.287041982635856,
+      "median_ms_per_image": 5.084708682261407,
+      "throughput_img_per_s": 196.66810086654823
+    },
+    {
+      "batch_size": 128,
+      "repeats": 30,
+      "median_ms_per_call": 155.84645851049572,
+      "p95_ms_per_call": 182.80941690318286,
+      "median_ms_per_image": 1.2175504571132478,
+      "throughput_img_per_s": 821.3211979493242
+    }
+  ]
+}

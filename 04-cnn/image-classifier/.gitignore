@@ -1,0 +1,18 @@
+# Model weights and datasets: stored outside Git (see README "Artifacts")
+checkpoints/
+*.pt
+*.pth
+*.onnx
+
+# Datasets are stored in 04-cnn/data (see 04-cnn/.gitignore)
+
+# Frontend build and dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.ipynb_checkpoints/

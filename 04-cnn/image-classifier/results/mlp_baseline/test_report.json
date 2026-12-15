@@ -1,0 +1,259 @@
+{
+  "name": "mlp_baseline",
+  "kind": "mlp",
+  "device": "mps",
+  "model_kwargs": {
+    "hidden": [
+      1024,
+      512
+    ],
+    "dropout": 0.2
+  },
+  "normalization": "cifar",
+  "best_epoch": 15,
+  "val_accuracy": 0.487199991941452,
+  "test_loss": 1.4690369367599487,
+  "test_accuracy": 0.4875999987125397,
+  "test_macro_f1": 0.4808938298733863,
+  "per_class": [
+    {
+      "class": "airplane",
+      "precision": 0.5707070707070707,
+      "recall": 0.565,
+      "f1": 0.5678391959798995,
+      "support": 1000
+    },
+    {
+      "class": "automobile",
+      "precision": 0.6141649048625792,
+      "recall": 0.581,
+      "f1": 0.5971223021582733,
+      "support": 1000
+    },
+    {
+      "class": "bird",
+      "precision": 0.4501108647450111,
+      "recall": 0.203,
+      "f1": 0.2798070296347347,
+      "support": 1000
+    },
+    {
+      "class": "cat",
+      "precision": 0.3083038869257951,
+      "recall": 0.349,
+      "f1": 0.3273921200750469,
+      "support": 1000
+    },
+    {
+      "class": "deer",
+      "precision": 0.42045454545454547,
+      "recall": 0.37,
+      "f1": 0.39361702127659576,
+      "support": 1000
+    },
+    {
+      "class": "dog",
+      "precision": 0.4192477876106195,
+      "recall": 0.379,
+      "f1": 0.39810924369747897,
+      "support": 1000
+    },
+    {
+      "class": "frog",
+      "precision": 0.49872340425531914,
+      "recall": 0.586,
+      "f1": 0.5388505747126436,
+      "support": 1000
+    },
+    {
+      "class": "horse",
+      "precision": 0.5619146722164412,
+      "recall": 0.54,
+      "f1": 0.5507394186639469,
+      "support": 1000
+    },
+    {
+      "class": "ship",
+      "precision": 0.6257197696737045,
+      "recall": 0.652,
+      "f1": 0.6385896180215475,
+      "support": 1000
+    },
+    {
+      "class": "truck",
+      "precision": 0.42857142857142855,
+      "recall": 0.651,
+      "f1": 0.5168717745136958,
+      "support": 1000
+    }
+  ],
+  "top_confusions": [
+    {
+      "true": "automobile",
+      "predicted": "truck",
+      "count": 259
+    },
+    {
+      "true": "dog",
+      "predicted": "cat",
+      "count": 228
+    },
+    {
+      "true": "cat",
+      "predicted": "dog",
+      "count": 202
+    },
+    {
+      "true": "truck",
+      "predicted": "automobile",
+      "count": 152
+    },
+    {
+      "true": "deer",
+      "predicted": "frog",
+      "count": 149
+    }
+  ],
+  "confusion_matrix": [
+    [
+      565,
+      52,
+      26,
+      30,
+      40,
+      12,
+      26,
+      20,
+      132,
+      97
+    ],
+    [
+      25,
+      581,
+      11,
+      20,
+      9,
+      6,
+      12,
+      13,
+      64,
+      259
+    ],
+    [
+      102,
+      17,
+      203,
+      126,
+      144,
+      101,
+      148,
+      74,
+      28,
+      57
+    ],
+    [
+      40,
+      23,
+      42,
+      349,
+      56,
+      202,
+      117,
+      61,
+      23,
+      87
+    ],
+    [
+      54,
+      14,
+      59,
+      111,
+      370,
+      54,
+      149,
+      121,
+      31,
+      37
+    ],
+    [
+      39,
+      12,
+      45,
+      228,
+      66,
+      379,
+      73,
+      72,
+      25,
+      61
+    ],
+    [
+      8,
+      17,
+      23,
+      131,
+      83,
+      56,
+      586,
+      23,
+      16,
+      57
+    ],
+    [
+      38,
+      18,
+      29,
+      79,
+      75,
+      68,
+      37,
+      540,
+      15,
+      101
+    ],
+    [
+      83,
+      60,
+      4,
+      29,
+      23,
+      14,
+      8,
+      15,
+      652,
+      112
+    ],
+    [
+      36,
+      152,
+      9,
+      29,
+      14,
+      12,
+      19,
+      22,
+      56,
+      651
+    ]
+  ],
+  "parameters": 3676682,
+  "checkpoint_size_mb": 14.710161,
+  "latency": [
+    {
+      "batch_size": 1,
+      "repeats": 200,
+      "median_ms_per_call": 0.7906875107437372,
+      "p95_ms_per_call": 1.1902500409632921,
+      "median_ms_per_image": 0.7906875107437372,
+      "throughput_img_per_s": 1264.7221391664314
+    },
+    {
+      "batch_size": 128,
+      "repeats": 30,
+      "median_ms_per_call": 1.4278329908847809,
+      "p95_ms_per_call": 1.9664999563246965,
+      "median_ms_per_image": 0.01115494524128735,
+      "throughput_img_per_s": 89646.3387645096
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# Shared CIFAR-10 download cache (torchvision writes here)
+data/

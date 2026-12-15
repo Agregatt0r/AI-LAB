@@ -1,0 +1,242 @@
+[
+  {
+    "name": "cnn_main",
+    "kind": "cnn",
+    "pretrained": false,
+    "augment": true,
+    "parameters": 307946,
+    "checkpoint_mb": 1.248413,
+    "val_accuracy": 0.8802000284194946,
+    "test_accuracy": 0.8712999820709229,
+    "test_macro_f1": 0.8711766936183748,
+    "test_loss": 0.3800681233406067,
+    "best_epoch": 14,
+    "final_train_loss": 0.29684014552964105,
+    "final_val_loss": 0.35348257422447205,
+    "best_train_acc": 0.8958444444444444,
+    "generalization_gap": 0.019199985790252727,
+    "mean_epoch_seconds": 20.09873755828788,
+    "total_train_seconds": 310.6258391668089,
+    "latency_ms_per_image_bs1": 2.2340830182656646,
+    "latency_ms_per_image_bs128": 0.08127832006721292,
+    "throughput_img_s_bs128": 12303.403898764791,
+    "device": "mps",
+    "top_confusions": [
+      {
+        "true": "dog",
+        "predicted": "cat",
+        "count": 106
+      },
+      {
+        "true": "cat",
+        "predicted": "dog",
+        "count": 94
+      },
+      {
+        "true": "bird",
+        "predicted": "deer",
+        "count": 49
+      }
+    ]
+  },
+  {
+    "name": "cnn_no_augment",
+    "kind": "cnn",
+    "pretrained": false,
+    "augment": false,
+    "parameters": 307946,
+    "checkpoint_mb": 1.248677,
+    "val_accuracy": 0.8668000102043152,
+    "test_accuracy": 0.8615999817848206,
+    "test_macro_f1": 0.8614789576172189,
+    "test_loss": 0.495024710893631,
+    "best_epoch": 14,
+    "final_train_loss": 0.033165156368414564,
+    "final_val_loss": 0.47287100553512573,
+    "best_train_acc": 0.9927333333333334,
+    "generalization_gap": 0.12735557853910662,
+    "mean_epoch_seconds": 18.783298725013932,
+    "total_train_seconds": 291.70896395808086,
+    "latency_ms_per_image_bs1": 1.504875486716628,
+    "latency_ms_per_image_bs128": 0.16720784424251178,
+    "throughput_img_s_bs128": 5980.5806631274945,
+    "device": "mps",
+    "top_confusions": [
+      {
+        "true": "dog",
+        "predicted": "cat",
+        "count": 109
+      },
+      {
+        "true": "cat",
+        "predicted": "dog",
+        "count": 107
+      },
+      {
+        "true": "cat",
+        "predicted": "bird",
+        "count": 47
+      }
+    ]
+  },
+  {
+    "name": "cnn_no_bn",
+    "kind": "cnn",
+    "pretrained": false,
+    "augment": true,
+    "parameters": 307498,
+    "checkpoint_mb": 1.236001,
+    "val_accuracy": 0.8575999736785889,
+    "test_accuracy": 0.847100019454956,
+    "test_macro_f1": 0.846759854799233,
+    "test_loss": 0.45131978392601013,
+    "best_epoch": 15,
+    "final_train_loss": 0.39498736260202194,
+    "final_val_loss": 0.4210432469844818,
+    "best_train_acc": 0.8629333333333333,
+    "generalization_gap": 0.005333359654744463,
+    "mean_epoch_seconds": 19.13507162493964,
+    "total_train_seconds": 295.0718214160297,
+    "latency_ms_per_image_bs1": 0.9579374454915524,
+    "latency_ms_per_image_bs128": 0.16825570037326543,
+    "throughput_img_s_bs128": 5943.335041734446,
+    "device": "mps",
+    "top_confusions": [
+      {
+        "true": "cat",
+        "predicted": "dog",
+        "count": 139
+      },
+      {
+        "true": "dog",
+        "predicted": "cat",
+        "count": 115
+      },
+      {
+        "true": "ship",
+        "predicted": "airplane",
+        "count": 54
+      }
+    ]
+  },
+  {
+    "name": "cnn_no_dropout",
+    "kind": "cnn",
+    "pretrained": false,
+    "augment": true,
+    "parameters": 307946,
+    "checkpoint_mb": 1.248677,
+    "val_accuracy": 0.8859999775886536,
+    "test_accuracy": 0.8813999891281128,
+    "test_macro_f1": 0.8811142297517016,
+    "test_loss": 0.3644065260887146,
+    "best_epoch": 14,
+    "final_train_loss": 0.2415400535106659,
+    "final_val_loss": 0.33872291445732117,
+    "best_train_acc": 0.9144666666666666,
+    "generalization_gap": 0.0330000095367432,
+    "mean_epoch_seconds": 17.470432014018296,
+    "total_train_seconds": 270.44100000010803,
+    "latency_ms_per_image_bs1": 1.7309795366600156,
+    "latency_ms_per_image_bs128": 0.13828889859723859,
+    "throughput_img_s_bs128": 7231.238444616323,
+    "device": "mps",
+    "top_confusions": [
+      {
+        "true": "cat",
+        "predicted": "dog",
+        "count": 108
+      },
+      {
+        "true": "dog",
+        "predicted": "cat",
+        "count": 80
+      },
+      {
+        "true": "bird",
+        "predicted": "deer",
+        "count": 42
+      }
+    ]
+  },
+  {
+    "name": "mlp_baseline",
+    "kind": "mlp",
+    "pretrained": false,
+    "augment": true,
+    "parameters": 3676682,
+    "checkpoint_mb": 14.710161,
+    "val_accuracy": 0.487199991941452,
+    "test_accuracy": 0.4875999987125397,
+    "test_macro_f1": 0.4808938298733863,
+    "test_loss": 1.4690369367599487,
+    "best_epoch": 15,
+    "final_train_loss": 1.38458041850196,
+    "final_val_loss": 1.4933977127075195,
+    "best_train_acc": 0.5014888888888889,
+    "generalization_gap": 0.014288896947436847,
+    "mean_epoch_seconds": 3.308562769476945,
+    "total_train_seconds": 50.89610770903528,
+    "latency_ms_per_image_bs1": 0.7906875107437372,
+    "latency_ms_per_image_bs128": 0.01115494524128735,
+    "throughput_img_s_bs128": 89646.3387645096,
+    "device": "mps",
+    "top_confusions": [
+      {
+        "true": "automobile",
+        "predicted": "truck",
+        "count": 259
+      },
+      {
+        "true": "dog",
+        "predicted": "cat",
+        "count": 228
+      },
+      {
+        "true": "cat",
+        "predicted": "dog",
+        "count": 202
+      }
+    ]
+  },
+  {
+    "name": "resnet_scratch",
+    "kind": "resnet",
+    "pretrained": false,
+    "augment": true,
+    "parameters": 11173962,
+    "checkpoint_mb": 44.774539,
+    "val_accuracy": 0.925000011920929,
+    "test_accuracy": 0.9128999710083008,
+    "test_macro_f1": 0.9124415330176054,
+    "test_loss": 0.26321592926979065,
+    "best_epoch": 14,
+    "final_train_loss": 0.10249722560511695,
+    "final_val_loss": 0.2406720221042633,
+    "best_train_acc": 0.9609333333333333,
+    "generalization_gap": 0.043266681830088305,
+    "mean_epoch_seconds": 217.1475897694162,
+    "total_train_seconds": 3349.7642597500235,
+    "latency_ms_per_image_bs1": 5.084708682261407,
+    "latency_ms_per_image_bs128": 1.2175504571132478,
+    "throughput_img_s_bs128": 821.3211979493242,
+    "device": "mps",
+    "top_confusions": [
+      {
+        "true": "cat",
+        "predicted": "dog",
+        "count": 103
+      },
+      {
+        "true": "dog",
+        "predicted": "cat",
+        "count": 67
+      },
+      {
+        "true": "bird",
+        "predicted": "frog",
+        "count": 34
+      }
+    ]
+  }
+]
